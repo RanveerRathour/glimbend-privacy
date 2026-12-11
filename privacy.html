@@ -17,7 +17,7 @@
 <body>
 
 <h1>Glimbend Privacy Policy</h1>
-<p class="meta">Last updated: 8 December 2026</p>
+<p class="meta">Last updated: 11 December 2026</p>
 
 <p>This policy explains what information the Glimbend mobile game (the "App", Android package <code>com.glimbend</code>) collects, how it is used, and who it is shared with. It is provided by Focus Flux Studio ("we", "us"). You can reach us at <a href="mailto:focusfluxstudio@gmail.com">focusfluxstudio@gmail.com</a>.</p>
 
@@ -27,6 +27,7 @@
 <p>The App stores the following on your device so the game can remember where you are:</p>
 <ul>
   <li>Your progress: levels completed, stars, best results, gems, hints, goals and trails earned, and unfinished drawings for the current session.</li>
+  <li>Friend challenges and badges: how many challenges you have cleared and sent, short random codes of recent challenge links (so the same link is not counted twice), your best result on each challenged level, and the badges you have earned with their dates.</li>
   <li>Your settings, such as sound, vibration and display options.</li>
   <li>A saved copy of whether you own the ad-free purchase, so the App works offline.</li>
   <li>A count of levels played without an internet connection, and whether you have already been asked about notifications.</li>
@@ -34,7 +35,7 @@
 <p>This data stays on your device unless you turn on cloud save (section 2). It is removed when you uninstall the App or clear its storage. On Android, the system's Auto Backup feature may copy this data to your own Google account, according to your device's backup settings. We have no access to those backups.</p>
 
 <h2>2. Cloud save (Android, optional)</h2>
-<p>If you sign in to Google Play Games from the App's Settings, your progress and in-game settings are saved to your Google account using Google Play Games Services "Saved Games". This lets you restore your progress on a new phone or after reinstalling. The data is stored and processed by Google, not by us, and is tied to your Google account. Signing in is optional. You can use the App without it.</p>
+<p>If you sign in to Google Play Games from the App's Settings, your progress (including friend challenges and badges) and in-game settings are saved to your Google account using Google Play Games Services "Saved Games". This lets you restore your progress on a new phone or after reinstalling. The data is stored and processed by Google, not by us, and is tied to your Google account. Signing in is optional. You can use the App without it.</p>
 <p>When you use "Reset progress" in the App, the online copy is replaced with the reset progress. You can also manage or delete your Play Games data in the Google Play Games app or in your Google account settings.</p>
 
 <h2>3. Analytics and crash reports</h2>
@@ -42,6 +43,7 @@
 <p><strong>Analytics.</strong> Firebase Analytics records events about how you use the App, including:</p>
 <ul>
   <li>Game activity: levels started, attempted, completed and failed, stars and ink used, hints, tutorial steps, goals and trails;</li>
+  <li>Friend challenges: challenge links opened, challenges cleared and shared, and badges earned (the challenge link itself is never sent);</li>
   <li>Screens opened and settings changed;</li>
   <li>Ads shown and watched, ad-free purchase steps, and notification events (for example whether you allowed notifications or opened one);</li>
   <li>Summary values such as levels completed, total stars, whether you own ad-free and whether notifications are on.</li>
@@ -85,21 +87,27 @@
 <p>To confirm that a purchase is genuine, the App sends the purchase receipt that Google Play signed (product, order number, purchase time and purchase token) to a small verification service that we run on Google Cloud (Cloud Functions for Firebase, in the United States). The service checks the receipt's signature and asks Google Play whether the purchase is valid and has not been refunded, then replies only yes or no. It does not store the receipt or write it to logs. The receipt does not contain your name, email address or payment details. Like any Google Cloud service, it keeps standard request logs (such as IP address and time) for a limited period for security and operation.</p>
 <p>The result is saved on your device so the App works offline. Refunds are handled by Google Play.</p>
 
-<h2>8. Information we do not collect</h2>
+<h2>8. Friend challenges and sharing</h2>
+<p>You can challenge a friend to a level or share a badge you have earned. When you do, the App draws a picture of your result and opens your device's share menu. You choose the app and the person to send it to; the App does not send the picture or the link anywhere by itself.</p>
+<p>A challenge link contains only a short scrambled code naming the level, the kind of challenge, your stars and the glass you used, and a random number. It does not contain your name, an account, or a device identifier. When you share a challenge, the App also copies the link to your device's clipboard so you can paste it, for example as a link sticker in a story.</p>
+<p>Links point to <strong>glimbend.web.app</strong>, a page hosted on Google Firebase Hosting. When someone opens a link, their browser contacts Google's servers, which receive standard request information such as IP address, browser type and time, as with any website. If the person does not have the App, the page offers a Google Play link that passes the challenge code to Google Play.</p>
+<p>When you open a challenge in the App, your result on that level, the number of challenges you have cleared and sent, and your badges are stored with your progress (sections 1 and 2).</p>
+
+<h2>9. Information we do not collect</h2>
 <ul>
   <li>We do not ask you to create an account, and we do not collect your name, email address, phone number or contact list.</li>
   <li>We do not access your precise location, camera, microphone, photos or files.</li>
 </ul>
 
-<h2>9. Why we use this information</h2>
+<h2>10. Why we use this information</h2>
 <ul>
-  <li>To run the game and keep your progress (sections 1 and 2): to provide the App you chose to use.</li>
+  <li>To run the game and keep your progress (sections 1 and 2) and to run friend challenges (section 8): to provide the App you chose to use.</li>
   <li>Analytics, crash reports, game settings and the purchase check (sections 3, 5 and 7): our legitimate interest in keeping the game working, secure and enjoyable, and in confirming purchases.</li>
   <li>Notifications (section 4): your permission, which you can withdraw in your device's settings.</li>
   <li>Personalised ads (section 6): your consent where the law requires it. Otherwise ads are shown under our legitimate interest in funding a free game.</li>
 </ul>
 
-<h2>10. Who we share information with</h2>
+<h2>11. Who we share information with</h2>
 <p>We do not sell your personal information. Information is processed by the services below, each under its own terms and privacy policy:</p>
 <ul>
   <li><strong>Google AdMob / Google Mobile Ads</strong>: ads (section 6).</li>
@@ -107,12 +115,13 @@
   <li><strong>Google Cloud</strong> (Cloud Functions for Firebase): the purchase check (section 7).</li>
   <li><strong>Google Play Billing</strong>: purchases (section 7).</li>
   <li><strong>Google Play Games Services</strong>: optional cloud save (section 2).</li>
-  <li><strong>Google Play</strong>: app updates (section 5).</li>
+  <li><strong>Google Play</strong>: app updates (section 5), and the challenge code passed when a friend installs the App from a challenge link (section 8).</li>
+  <li><strong>Google Firebase Hosting</strong>: the challenge link page at glimbend.web.app (section 8).</li>
 </ul>
 <p>Under some US state laws, personalised advertising by Google (section 6) may count as "sharing" personal information for cross-context behavioural advertising. You can opt out of it as described in section 6.</p>
 <p>Google may process this information in the United States and other countries where it operates. Google provides safeguards for these transfers, such as the European Commission's standard contractual clauses. Google's privacy policy is available at <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>, and Firebase's privacy information at <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a>.</p>
 
-<h2>11. Data retention and deletion</h2>
+<h2>12. Data retention and deletion</h2>
 <ul>
   <li>Local data: kept until you use "Reset progress" in the App's Settings, clear the App's storage, or uninstall the App.</li>
   <li>Cloud save: kept in your Google account until you delete the saved game from the Google Play Games app or your Google account settings.</li>
@@ -122,20 +131,20 @@
 </ul>
 <p>Because analytics and crash data are not linked to your name or email address, we usually cannot find your records from your contact details alone. Uninstalling the App resets the identifiers used, and older data is deleted at the end of its retention period. If you want it deleted sooner, contact us and we will work with you to identify it.</p>
 
-<h2>12. Children's privacy</h2>
+<h2>13. Children's privacy</h2>
 <p>Glimbend is not directed to children under 13 (or the higher minimum age set by your country). We do not knowingly collect personal information from children. If you believe a child has provided personal information through the App, please contact us and we will help resolve it.</p>
 
-<h2>13. Your rights</h2>
+<h2>14. Your rights</h2>
 <p>Depending on where you live (for example in the European Economic Area, the United Kingdom, or California), you may have rights to access, correct, delete or restrict the use of your personal data, to object to its use, and to withdraw consent. You can also complain to your local data protection authority.</p>
 <p>For data held by Google for its own purposes, such as cloud save and ad personalisation, use your Google account settings or the contact details in Google's privacy policy. For analytics and crash data that Firebase processes for us, email us at <a href="mailto:focusfluxstudio@gmail.com">focusfluxstudio@gmail.com</a>. We will answer within one month.</p>
 
-<h2>14. Security</h2>
+<h2>15. Security</h2>
 <p>Data sent between the App, Google services and our purchase check is protected by encrypted connections. Data on your device is protected by your device's security. No method of storage or transmission is completely secure.</p>
 
-<h2>15. Changes to this policy</h2>
+<h2>16. Changes to this policy</h2>
 <p>We may update this policy, for example if we add a new feature or service. The latest version is always available at this page, with the "Last updated" date at the top. Significant changes will also be noted in the App's store listing or in the App.</p>
 
-<h2>16. Contact</h2>
+<h2>17. Contact</h2>
 <p>Questions about this policy: <a href="mailto:focusfluxstudio@gmail.com">focusfluxstudio@gmail.com</a></p>
 
 </body>
